@@ -22,7 +22,7 @@ helloworld.c
 # $RISCV is pointed to riscv64-unknown-linux-gnu toolchain, ISA rv64imafd and ABI lp64d
 
 # -fuse-ld instructs clang using the linker from the GNU toolchain, not the host linker or lld
-# --gcc-toolchain let the LLVM discover and use the cross compiling GNU toolchain, so the compiler related library for the target can be 
+# --gcc-toolchain let the LLVM discover and use the cross compiling GNU toolchain, so the compiler library for the target can be found and linked
 # --sysroot let the code is compiled and linked with the header and library for target(RV64), not host(x64)
 $ clang \
   -fuse-ld=$RISCV/bin/riscv64-unknown-linux-gnu-ld \
