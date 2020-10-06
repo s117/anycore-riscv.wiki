@@ -57,4 +57,8 @@ hello world
 
 If met any error, add switch -v to clang to show a detailed trace for the compilation process.
 
+Add switch -g to clang for compiling with source-level debug information.
+
+`llvm-objdump -S` works fine with RV64 elf out-of-box
+
 More test is needed.
